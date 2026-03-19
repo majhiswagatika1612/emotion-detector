@@ -1,0 +1,5 @@
+{
+  "name": "Emotion Detector AI",
+  "description": "A Python + Watson NLP based emotion detection application with a Flask backend and React frontend.",
+  "requestFramePermissions": []
+}
